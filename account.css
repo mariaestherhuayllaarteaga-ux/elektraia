@@ -1,0 +1,13 @@
+.account-modal{position:fixed;inset:0;background:#1c201dd9;z-index:16;display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(6px)}
+.account-modal.open{display:flex}
+.account-box{width:min(430px,100%);background:var(--paper);padding:36px;position:relative}
+.account-box h2{font:34px "Playfair Display",serif;margin:8px 0}
+.account-box>p{font-size:12px;line-height:1.6;color:var(--muted);margin-bottom:20px}
+.google-btn{width:100%;height:46px;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:11px;font-size:12px}
+.google-mark{font:bold 17px Arial,sans-serif;color:#4285f4}
+.account-divider{display:flex;align-items:center;gap:12px;margin:18px 0;color:var(--muted);font:9px "DM Mono",monospace}
+.account-divider:before,.account-divider:after{content:"";height:1px;background:var(--line);flex:1}
+.account-box label{display:block;font-size:10px;color:#65695f;margin:12px 0}
+.account-box input{display:block;width:100%;margin-top:6px;border:1px solid var(--line);background:#faf9f5;padding:12px;font-size:12px}
+.account-box .save{margin-top:12px}
+.account-privacy{font-size:9px!important;color:var(--muted)!important;margin:14px 0 0!important}
